@@ -147,7 +147,7 @@ def main() -> None:
         "optional_starters_created": bool(args.include_optional),
     }
     manifest_path = root / "paper_src" / "workspace_manifest.json"
-    manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    write_text_if_missing(manifest_path, json.dumps(manifest, indent=2))
 
     print(f"Workspace created at: {root}")
     print("Profile: compact-code-first")

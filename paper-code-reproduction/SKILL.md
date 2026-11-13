@@ -24,14 +24,14 @@ Do not build a large report package, numbered admin tree, dashboard, artifact gu
 4. Separate exact paper facts from inferred implementation choices.
 5. Record missing details, assumptions, substitutions, and deviations in one concise note instead of scattering them across many files.
 6. Keep code readable enough that the user can study the method directly.
-7. Do not call external reference skills. Use only this skill's scripts, references, and local project artifacts.
+7. Use other available tools or skills when they are useful and compatible with the user's instructions.
 
 ## First Move
 
 1. Search the working directory for PDF files.
 2. If there is exactly one plausible paper PDF, use it. If there are several, ask which one is the target.
 3. Run `scripts/inspect_pdf.py` when lightweight PDF metadata or an intake summary will help.
-4. Run `scripts/scaffold_reproduction_workspace.py --project-root <project-root> --paper <paper>` before substantial file creation.
+4. Use `scripts/scaffold_reproduction_workspace.py --project-root <project-root> --paper <paper>` when its structure fits the task; preserve existing project conventions and files.
 5. Fill the top of `README.md` before coding: target, reading order, first runnable command, current status, and known gaps.
 
 The default scaffold is intentionally small:

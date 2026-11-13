@@ -10,7 +10,11 @@ from pathlib import Path
 
 
 def find_pdfs(root: Path) -> list[Path]:
-    return sorted(path for path in root.iterdir() if path.is_file() and path.suffix.lower() == ".pdf")
+    locations = [root]
+    if (root / "paper_src").is_dir():
+        locations.append(root / "paper_src")
+    return sorted(path for location in locations for path in location.iterdir()
+                  if path.is_file() and path.suffix.lower() == ".pdf")
 
 
 def guess_title_from_filename(path: Path) -> str:
