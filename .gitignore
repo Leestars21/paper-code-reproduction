@@ -20,3 +20,10 @@ paper_src/
 
 .DS_Store
 Thumbs.db
+.env
+.env.*
+!.env.example
+.venv/
+.local/
+.tavily/
+.playwright-mcp/
